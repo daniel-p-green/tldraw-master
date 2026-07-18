@@ -1,0 +1,5 @@
+interface:
+  display_name: "tldraw Master"
+  short_description: "Produce polished, editable, and verified tldraw canvases"
+  default_prompt: "Use tldraw Master to create or improve this canvas, preserve editability, and verify both structure and visual quality."
+
